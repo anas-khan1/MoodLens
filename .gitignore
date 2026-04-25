@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Dataset
+data/
+
+# Model artifacts
+*.h5
+*.keras
+*.tflite
+*.onnx
+models/*
+!models/.gitkeep
+!models/emotion_model.h5
+!models/emotion_model.tflite
+
+# Generated outputs
+training_history.png
+*.log
+training_log*.txt
+eval_output*.txt
+eval_tta_output.txt
+_epoch_summary.txt
+_progress.txt
+_unicode_check.txt
+recording_*.mp4
+moodlens_screenshot_*.png
+screenshot_*.png
+logs/
+
+# IDE/system
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
